@@ -1,5 +1,3 @@
-# Getting started
-
 Mache is designed to work in two main ways:
 * Embedded and instantiated within your Java programs
 * As a standalone REST service that expects to receive and persists values in the cache as Json documents (this allows Mache to work with any language stack for which there is a REST client api).
@@ -7,6 +5,7 @@ Mache is designed to work in two main ways:
 
 # Instantiating your first mache
 
+Mache makes extensive use of the builder pattern.  Each of the platform-specific plugins (i.e. messaging, or databases), provide their own specific parts of the builder to enable custom configuration for each plugin.  Broadly speaking, the procedure to embed Mache within your application is as follows:  
  1. Add mache-core.jar to the classpath
  2. Add the chosen in memory cache provider jar to the classpath; mache-caffeine.jar,
     mache-guava.jar or mache-chroniclemap.jar
@@ -39,7 +38,11 @@ are constructed can be found in the `mache-example` component
 * `mache-example/src/examples/java/com/excelian/mache/examples/mongo/MongoExample.java`
 
 ## End-to-end example code
-The following example will instantiate a Mache instance using the builder, and then use it to store TestEntity instances.  
+The following example will instantiate a Mache instance using the builder, and then use it to store TestEntity instances. To compile the following example, the following Mache dependencies will be required:
+ * mache-core
+ * mache-caffeine 
+ * mache-mongo
+
 ```` java
 @Document
 public static class TestEntity {
