@@ -1,4 +1,4 @@
-It is possible to run the RESTful Mache service as an system service using a wrapper. Running the REST service in this way has a number of advantages such as automatic restarts and better integration with existing service reporting/monitoring. 
+It is possible to run the RESTful Mache service as a system service using a wrapper. Running the REST service in this way has a number of advantages such as automatic restarts and better integration with existing service reporting/monitoring. 
 
 The Yet Another Java Service Wrapper ([YAJSW](http://yajsw.sourceforge.net/)) is used to provide the service wrapper for Mache, YAJSW is an Apache licensed project that provides wrappers to managed UNIX/Windows/OSX services.
 
