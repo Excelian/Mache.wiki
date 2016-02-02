@@ -50,8 +50,8 @@ If is often desirable to remove large maps from memory after a specific period (
 be created with the configuration parameter timeToLiveMillis, this parameter indicates the time in milliseconds that a map should
 live before being evicted from the cache. If no eviction is required this can be set to 0.
 
-
-
+=== Running as a service ===
+There is a separate guide to install Mache [[Running as a service]].
 
 ==Endpoint Documentation/Testing==
 
