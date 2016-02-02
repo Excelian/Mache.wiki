@@ -38,7 +38,8 @@ are constructed can be found in the `mache-example` component
 * `mache-example/src/examples/java/com/excelian/mache/examples/couchbase/CouchbaseExample.java`
 * `mache-example/src/examples/java/com/excelian/mache/examples/mongo/MongoExample.java`
 
-
+## End-to-end example code
+The following example will instantiate a Mache instance using the builder, and then use it to store TestEntity instances.  
 ```` java
 @Document
 public static class TestEntity {
