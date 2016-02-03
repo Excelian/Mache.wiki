@@ -5,7 +5,7 @@ The Mache REST Service is a configurable RESTful service that provides access to
 
 == Simplest usecase ==
 
-The simplest way to use the REST endpoint is as a standalone service.  A Groovy script is used to configure and start the service, example of which are provided in the mache-vertx\src\main\groovy folder. The groovy script is responsible for configuring the
+The simplest way to use the REST endpoint is as a standalone service.  A Groovy script is used to configure and start the service, example of which are provided in the mache-rest\src\test\groovy folder. The groovy script is responsible for configuring the
 server (port, address, access restrictions) and providing a delegate that is used to create an instance of Mache upon request from a REST client.  
 To start a REST service:
 
