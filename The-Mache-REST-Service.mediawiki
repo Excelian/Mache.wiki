@@ -6,10 +6,23 @@ The Mache REST Service is a configurable RESTful service that provides access to
 == Simplest usecase ==
 
 The simplest way to use the REST endpoint is as a standalone service.  A Groovy script is used to configure and start the service, example of which are provided in the mache-rest\src\test\groovy folder. The groovy script is responsible for configuring the
-server (port, address, access restrictions) and providing a delegate that is used to create an instance of Mache upon request from a REST client.  
+server (port, address, access restrictions) and providing a delegate that is used to create an instance of Mache upon request from a REST client.
 To start a REST service:
 
-
+<ol>
+<li>Include the mache-rest project from jcenter, if using gradle this is as simple as
+   <pre>
+   repositories {
+      jcenter()
+   }
+   dependencies {
+      compile "com.excelian.mache:mache-rest-fat:+"
+   }
+   </pre></li>
+<li>Add any further required dependencies for your configuration to the gradle file, for example mache-cassandra or mache-rabbit</li>
+<li>Add a groovy start script to the project, examples are provided in the mache-rest\src\test\groovy folder</li>
+<li>Run the groovy start script to launch the REST service!</li>
+</ol>
 
 == Further usecases ==
 
