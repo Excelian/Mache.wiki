@@ -6,7 +6,7 @@ To configure the Mache REST Service to run under YAJSW the following steps are r
 
 1. Download YAJSW and extract to a sensible location, once the service is installed if the location needs to be altered then the service will need to be reinstalled
 2. Create a mache folder within the extracted folder
-3. Copy the chosen/customised groovy start script into the mache file along with the mache-vertx dependency and any further dependencies
+3. Copy the chosen/customised groovy start script into the mache file along with the mache-rest dependency and any further dependencies
 4. Edit the conf\wrapper.conf as required, the example below specifies the example MongoConfig.groovy as a start script. The wrapper.conf should be edited to include your chosen groovy start script, the name of the service may also be customised as required.
 
    ***Note that if the configuration requires alteration once installed it is safest to uninstall the service before making the change***
